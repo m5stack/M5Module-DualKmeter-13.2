@@ -21,7 +21,6 @@ class MODULE_DUALKMETER {
     TwoWire *_wire;
     uint8_t _scl;
     uint8_t _sda;
-    uint8_t _speed;
     void writeBytes(uint8_t addr, uint8_t reg, uint8_t *buffer, uint8_t length);
     void writeBytes(uint8_t addr, uint8_t reg, int8_t *buffer, uint8_t length);
     void readBytes(uint8_t addr, uint8_t reg, uint8_t *buffer, uint8_t length);
